@@ -25,3 +25,5 @@ As a developer using the Stripe API, you can:
 - Issue refunds
 - Etc.
 - ...
+## Balance
+You can use the balance request to find out the amount available on a credit card.
