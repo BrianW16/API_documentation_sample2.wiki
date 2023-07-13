@@ -16,6 +16,8 @@ It may look like:
 ##  Requests and Responses
 Requests you can use...
 What you can expect as a response...
+  200: OK
+  400: Bad Request
 
 ## Function
 What you can do using the Stripe API?
@@ -28,6 +30,38 @@ As a developer using the Stripe API, you can:
 ## Balance
 You can use the balance request to find out the amount available on a credit card.
 
-GET operation is used for this request.
+`GET `operation is used for this request.
 Endpoint for this operation: 
-**{{baseUrl}}/v1/balance**
+`**{{baseUrl}}/v1/balance**`
+
+### Responses
+Will return standard codes.
+
+Response Code `200: OK`
+
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
+
+### Parameters:
+
+`param1` - when to use; type; optional/mandatory; prefixed values; example...
